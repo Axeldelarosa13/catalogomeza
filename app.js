@@ -1,102 +1,131 @@
-(()=>{'use strict';
-const PHONE='5213151203120', $=s=>document.querySelector(s);
-const names=[
-['Cilindro de gas LP 10 kg','Hogar'],
-['Set de cocina rosa','Cocina'],
-['Batería de cocina rosa','Cocina'],
-['Ollas y sartenes rosa','Cocina'],
-['Cocina con batería de ollas','Cocina'],
-['Set de ollas turquesa','Cocina'],
-['Batería de cocina rosa con utensilios','Cocina'],
-['Preparación en cocina','Cocina'],
-['Juego de sartenes negros','Cocina'],
-['Batería de cocina negra','Cocina'],
-['Batería de cocina negra con accesorios','Cocina'],
-['Batería de cocina acero inoxidable','Cocina'],
-['Juego de cuchillos blanco marmolado','Cocina'],
-['Batería de cocina rosa','Cocina'],
-['Vajilla blanca 16 piezas','Cocina'],
-['Vajilla roja 30 piezas','Cocina'],
-['Especiero giratorio','Cocina'],
-['Organizador de baño','Hogar'],
-['Juego de cama','Descanso'],
-['Cortina de baño','Descanso'],
-['Colcha negra y gris','Descanso'],
-['Toalla azul rey','Descanso'],
-['Cobertor infantil BTS','Descanso'],
-['Juego de cuchillos acabado madera','Cocina'],
-['Juego de cuchillos marmolado café','Cocina'],
-['Ventilador de pedestal Mytek 20 pulgadas','Electrodomésticos'],
-['Cajonera de 4 cajones','Hogar'],
-['Juego de cuchillos blanco marmolado','Cocina'],
-['Cubre sillón','Descanso'],
-['Juego de sartenes turquesa','Cocina'],
-['Mesa barra multiusos','Hogar'],
-['Estante Duna de 5 niveles','Hogar'],
-['Mesa barra Triana','Hogar'],
-['Silla Acapulco mecedora','Exterior'],
-['Almohada Sognare Colors blanca','Descanso'],
-['Silla reclinable Zero Gravity','Exterior'],
-['Almohada Sognare Colors negra','Descanso'],
-['Cajonera de 10 cajones','Hogar'],
-['Vaporera El Abuelo 90 litros','Cocina'],
-['Silla camastro','Exterior'],
-['Ventilador de techo','Electrodomésticos'],
-['Juego de cocina negro','Cocina'],
-['Lavadora Acros 15 kg','Electrodomésticos'],
-['Vajilla de cerámica negra 30 piezas','Cocina'],
-['Ventilador de pedestal','Electrodomésticos'],
-['Refrigerador Midea una puerta','Electrodomésticos'],
-['Set de ollas turquesa','Cocina'],
-['Juego de ollas y sartenes','Cocina'],
-['Licuadora Oster','Electrodomésticos'],
-['Horno eléctrico Mabe 10 litros','Electrodomésticos'],
-['Protector impermeable de bambú','Descanso'],
-['Olla a presión premium','Cocina'],
-['Set de ollas de aluminio','Cocina'],
-['Set de cocina rosa','Cocina'],
-['Mesa barra multiusos','Hogar'],
-['Ventilador de pedestal','Electrodomésticos'],
-['Juego de sartenes','Cocina'],
-['Kit de especias giratorio','Cocina'],
-['Plancha T-fal azul','Electrodomésticos'],
-['Ventilador de piso 20 pulgadas','Electrodomésticos'],
-['Sartenes con tapa','Cocina'],
-['Colcha negra y gris','Descanso'],
-['Organizador para baño','Hogar'],
-['Juego de sartenes turquesa','Cocina'],
-['Malteadora RCA','Electrodomésticos'],
-['Portagarrafón con alacena','Hogar'],
-['Hielera Nordic 45 litros','Exterior'],
-['Microondas AUCMA','Electrodomésticos'],
-['Ventilador de pedestal Mytek','Electrodomésticos'],
-['Vaporera de acero inoxidable','Cocina'],
-['Mesa plegable','Hogar'],
-['Termo King 5 galones','Exterior'],
-['Termo 3.8 litros','Exterior'],
-['Mesa barra multiusos','Hogar'],
-['Mesa barra Triana','Hogar'],
-['Silla Acapulco','Exterior'],
-['Almohada Sognare Colors','Descanso'],
-['Silla reclinable Zero Gravity','Exterior'],
-['Juego de cuchillos','Cocina'],
-['Cajonera de 10 cajones','Hogar'],
-['Batería de cocina de acero inoxidable','Cocina'],
-['Armario alto Porto','Hogar']
+'use strict';
+const $=id=>document.getElementById(id);
+const key='meza-favoritos';
+const favorites=new Set();
+try {for(const id of JSON.parse(localStorage.getItem(key)||'[]'))favorites.add(id)}catch{}
+const categories=['Cocina','Hogar','Descanso','Electrodomésticos','Exterior'];
+const paths=[
+ 'M3 10h18v7q0 3-3 3H6q-3 0-3-3zM2 7h20M9 7V4h6v3M1 12h2m18 0h2',
+ 'M2 11 12 3l10 8M5 9v12h5v-7h4v7h5V9',
+ 'M2 19V6m20 13v-7H2v5h20M5 12V8h5v4m2 0V8h7q3 0 3 4',
+ 'M5 2h14v20H5zM8 5h1m3 0h4M17 14a5 5 0 1 1-10 0 5 5 0 1 1 10 0',
+ 'M12 7a5 5 0 1 1 0 10 5 5 0 1 1 0-10M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2'
 ];
-const products=names.map((x,i)=>({id:i+1,name:x[0],cat:x[1],img:`assets/producto-${String(i+1).padStart(3,'0')}.webp`}));
-const cats=['Todos','Cocina','Hogar','Descanso','Electrodomésticos','Exterior'];
-const icons={Cocina:'♨',Hogar:'⌂',Descanso:'☾',Electrodomésticos:'⚡',Exterior:'☀'};
-let active='Todos',limit=16,query='';
-const wa=p=>`https://wa.me/${PHONE}?text=${encodeURIComponent(`Hola, me interesa ${p.name} (artículo ${String(p.id).padStart(2,'0')}) del catálogo de Novedades Meza. ¿Me comparten precio y disponibilidad?`)}`;
-function visible(){let arr=products.filter(p=>(active==='Todos'||p.cat===active)&&(`${p.name} ${p.cat} ${p.id}`).toLocaleLowerCase('es').includes(query));const s=$('#sort').value;if(s==='az')arr.sort((a,b)=>a.name.localeCompare(b.name,'es'));if(s==='za')arr.sort((a,b)=>b.name.localeCompare(a.name,'es'));return arr}
-function openProduct(id){const p=products.find(x=>x.id===id);if(!p)return;$('#modalImg').src=p.img;$('#modalImg').alt=p.name;$('#modalCat').textContent=p.cat;$('#modalTitle').textContent=p.name;$('#modalDesc').textContent='Consulta con nosotros el precio, características, colores disponibles y existencia de este artículo.';$('#modalAsk').href=wa(p);$('#modal').classList.add('open');document.body.style.overflow='hidden';$('#close').focus()}
-function close(){ $('#modal').classList.remove('open');document.body.style.overflow=''}
-function draw(){const arr=visible(),shown=arr.slice(0,limit);$('#count').textContent=`Mostrando ${shown.length} de ${arr.length} artículos`;$('#grid').innerHTML=shown.length?shown.map(p=>`<article class="product"><button class="product-photo" data-open="${p.id}" aria-label="Ver ${p.name}"><img src="${p.img}" alt="${p.name}" loading="lazy"><span class="product-tag">${p.cat}</span></button><div class="product-body"><span class="product-cat">${p.cat}</span><h3>${p.name}</h3><div class="product-bottom"><button class="more" data-open="${p.id}">VER DETALLES ↗</button><a class="wa-mini" href="${wa(p)}" target="_blank" rel="noopener">Consultar precio</a></div></div></article>`).join(''):'<div class="no-results">No encontramos artículos con esa búsqueda. Prueba con otra palabra o categoría.</div>';$('#grid').querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openProduct(+b.dataset.open)));$('#loadMore').style.display=arr.length>limit?'inline-block':'none';$('#loadMore').textContent=`VER MÁS ARTÍCULOS (${Math.min(arr.length-limit,16)} más)`}
-$('#filters').innerHTML=cats.map(c=>`<button class="chip ${c==='Todos'?'active':''}" data-cat="${c}">${c}</button>`).join('');
-$('#categoryTiles').innerHTML=cats.slice(1).map(c=>`<button class="category-tile" data-tile="${c}"><span class="symbol">${icons[c]}</span><b>${c}</b><small>${products.filter(p=>p.cat===c).length} artículos</small></button>`).join('');
-$('#filters').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.cat;limit=16;$('#filters').querySelector('.active')?.classList.remove('active');b.classList.add('active');draw()}));
-$('#categoryTiles').querySelectorAll('[data-tile]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.tile;limit=16;$('#filters').querySelector('.active')?.classList.remove('active');$('#filters').querySelector(`[data-cat="${active}"]`)?.classList.add('active');draw();$('#catalogo').scrollIntoView({behavior:'smooth'})}));
-$('#search').addEventListener('input',e=>{query=e.target.value.trim().toLocaleLowerCase('es');limit=16;draw()});$('#sort').addEventListener('change',()=>{limit=16;draw()});$('#loadMore').addEventListener('click',()=>{limit+=16;draw()});
-$('#close').addEventListener('click',close);$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});$('#year').textContent=new Date().getFullYear();const menu=$('#menu'),nav=$('#nav');menu.addEventListener('click',()=>{nav.classList.toggle('open');menu.textContent=nav.classList.contains('open')?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.textContent='☰'}));draw();
-})();
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const code=p=>String(p.id).padStart(2,'0');
+const url=p=>location.origin+location.pathname+'#producto-'+p.id;
+const wa=p=>'https://wa.me/5213151203120?text='+encodeURIComponent('Hola, ¿me comparten precio y disponibilidad de '+p.name+' (artículo '+code(p)+')? '+url(p));
+let products=[],active='Todos',limit=16,current,slide=0;
+function matches(p){
+ if(active==='Favoritos'?!favorites.has(p.id):active!=='Todos'&&active!==p.cat)return false;
+ const query=normalize($('search').value);
+ if(/^\d+$/.test(query))return p.id===Number(query);
+ const words=normalize(p.name+' '+p.cat).split(' ');
+ return query.split(' ').every(q=>words.some(w=>w.startsWith(q)||q.length>4&&q.endsWith('s')&&(w===q.slice(0,-1)||q.endsWith('es')&&w===q.slice(0,-2))));
+}
+function paintSaved(){
+ $('saved').textContent='♡ '+favorites.size;
+ $('saved').setAttribute('aria-label','Ver favoritos ('+favorites.size+')');
+ $('saved').setAttribute('aria-pressed',active==='Favoritos');
+ document.querySelectorAll('[data-save]').forEach(b=>{
+   const yes=favorites.has(+b.dataset.save);
+   b.textContent=yes?'♥':'♡';b.setAttribute('aria-pressed',yes);
+ });
+ if(current){
+   const yes=favorites.has(current.id);
+   $('saveItem').textContent=yes?'♥ Guardado':'♡ Guardar';
+   $('saveItem').setAttribute('aria-pressed',yes);
+ }
+}
+function draw(){
+ const items=products.filter(matches),sort=$('sort').value;
+ if(sort!=='default')items.sort((a,b)=>a.name.localeCompare(b.name,'es')*(sort==='az'?1:-1));
+ const shown=items.slice(0,limit);
+ $('count').textContent='Mostrando '+shown.length+' de '+items.length+' artículos';
+ $('reset').hidden=active==='Todos'&&!$('search').value&&sort==='default';
+ document.querySelectorAll('[data-cat]').forEach(b=>{
+   b.classList.toggle('active',b.dataset.cat===active);b.setAttribute('aria-pressed',b.dataset.cat===active);
+ });
+ $('grid').innerHTML=shown.map(p=>`<article class="product">
+ <button class="product-photo" data-open="${p.id}" aria-label="Ver ${p.name}, artículo ${code(p)}"><img src="${p.img}" alt="${p.name}" loading="lazy" decoding="async"></button>
+ <div class="product-body"><div class="line"><span class="product-cat">${p.cat} · ${code(p)}</span><button class="heart" aria-label="Favorito, ${p.name}" data-save="${p.id}"></button></div>
+ <h3>${p.name}</h3><div class="product-bottom"><button class="more" data-open="${p.id}">Ver detalles ↗</button><a class="wa-mini" href="${wa(p)}" target="_blank" rel="noopener">Consultar precio</a></div></div></article>`).join('')||
+ '<div class="no-results">'+(active==='Favoritos'&&!favorites.size?'Toca el corazón de un artículo para guardarlo en este navegador.':'No encontramos artículos. Prueba con otra palabra o limpia los filtros.')+'</div>';
+ $('loadMore').style.display=items.length>limit?'inline-block':'none';
+ $('loadMore').textContent='Ver más artículos ('+Math.max(0,Math.min(16,items.length-limit))+' más)';
+ paintSaved();
+}
+function toggle(id){
+ if(favorites.has(id))favorites.delete(id);else favorites.add(id);
+ try{localStorage.setItem(key,JSON.stringify([...favorites]))}catch{}
+ if(active==='Favoritos')draw();else paintSaved();
+}
+function select(c,scroll=false){
+ active=c;limit=16;
+ if(scroll){$('search').value='';$('catalogo').scrollIntoView()}
+ draw();
+}
+function route(){
+ const p=products.find(x=>'#producto-'+x.id===location.hash);
+ if(!p){if($('modal').open)$('modal').close();current=null;return}
+ current=p;
+ $('modalImg').src=p.img;$('modalImg').alt=p.name;
+ $('modalCat').textContent=p.cat+' · Artículo '+code(p);
+ $('modalTitle').textContent=p.name;
+ $('modalDesc').textContent=p.desc;
+ $('modalAsk').href=wa(p);$('notice').textContent='';
+ paintSaved();
+ if(!$('modal').open)$('modal').showModal();
+ document.querySelector('.modal-card').scrollTop=0;
+}
+function closeItem(){
+ if(history.state?.mezaItem)history.back();
+ else{history.replaceState(null,'','#catalogo');route();$('catalogo').scrollIntoView()}
+}
+function feature(){
+ const p=products.find(x=>x.id===[2,58,43,59,44][slide]);
+ $('feature').dataset.open=p.id;$('feature').setAttribute('aria-label','Ver '+p.name);
+ $('feature').firstElementChild.src=p.img;$('feature').firstElementChild.alt=p.name;
+ $('label').textContent=p.name;
+}
+function menu(show){
+ $('nav').classList.toggle('open',show);$('menu').textContent=show?'×':'☰';
+ $('menu').setAttribute('aria-expanded',show);$('menu').setAttribute('aria-label',show?'Cerrar menú':'Abrir menú');
+}
+$('menu').onclick=()=>menu(!$('nav').classList.contains('open'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+$('year').textContent=new Date().getFullYear();
+async function init(){
+ const response=await fetch('products.json?v=10');
+ if(!response.ok)throw Error('Catálogo no disponible');
+ products=await response.json();
+ $('categoryTiles').innerHTML=categories.map((c,i)=>`<button class="category-tile" data-tile="${c}"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[i]}"/></svg></span><b>${c}</b><small>${products.filter(p=>p.cat===c).length} artículos</small></button>`).join('');
+ $('filters').innerHTML=['Todos',...categories,'Favoritos'].map(c=>`<button class="chip" data-cat="${c}">${c}</button>`).join('');
+ document.addEventListener('click',e=>{
+   if(!e.target.closest('#menu'))menu(false);
+   const b=e.target.closest('button');if(!b)return;
+   const d=b.dataset;
+   if(d.open){history.pushState({mezaItem:true},'','#producto-'+d.open);route()}
+   if(d.save)toggle(+d.save);
+   if(d.tile)select(d.tile,true);
+   if(d.cat)select(d.cat);
+ });
+ $('prev').onclick=()=>{slide=(slide+4)%5;feature()};
+ $('next').onclick=()=>{slide=(slide+1)%5;feature()};
+ $('saved').onclick=()=>select(active==='Favoritos'?'Todos':'Favoritos',true);
+ $('search').oninput=$('sort').onchange=()=>{limit=16;draw()};
+ $('reset').onclick=()=>{$('search').value='';$('sort').value='default';select('Todos')};
+ $('loadMore').onclick=()=>{limit+=16;draw()};
+ $('saveItem').onclick=()=>toggle(current.id);
+ $('copy').onclick=async()=>{
+   const link=url(current);
+   try{await navigator.clipboard.writeText(link);$('notice').textContent='Enlace copiado'}catch{$('notice').textContent=link}
+ };
+ $('close').onclick=closeItem;
+ $('modal').oncancel=e=>{e.preventDefault();closeItem()};
+ $('modal').onclick=e=>{if(e.target===$('modal'))closeItem()};
+ window.addEventListener('popstate',route);window.addEventListener('hashchange',route);
+ feature();draw();route();
+ if(location.hash==='#catalogo')$('catalogo').scrollIntoView({behavior:'instant'});
+}
+init().catch(e=>{$('count').textContent='No se pudo cargar el catálogo.';$('grid').innerHTML='<button class="load" onclick="location.reload()">Volver a intentar</button>';console.error(e)});
