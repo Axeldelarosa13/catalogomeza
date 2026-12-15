@@ -1,0 +1,576 @@
+[
+  {
+    "id": 1,
+    "name": "Cilindro de gas LP 10 kg",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-001.webp"
+  },
+  {
+    "id": 2,
+    "name": "Set de cocina rosa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-002.webp"
+  },
+  {
+    "id": 3,
+    "name": "Batería de cocina rosa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-003.webp"
+  },
+  {
+    "id": 4,
+    "name": "Ollas y sartenes rosa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-004.webp"
+  },
+  {
+    "id": 5,
+    "name": "Cocina con batería de ollas",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-005.webp"
+  },
+  {
+    "id": 6,
+    "name": "Set de ollas turquesa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-006.webp"
+  },
+  {
+    "id": 7,
+    "name": "Batería de cocina rosa con utensilios",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-007.webp"
+  },
+  {
+    "id": 8,
+    "name": "Preparación en cocina",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-008.webp"
+  },
+  {
+    "id": 9,
+    "name": "Juego de sartenes negros",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-009.webp"
+  },
+  {
+    "id": 10,
+    "name": "Batería de cocina negra",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-010.webp"
+  },
+  {
+    "id": 11,
+    "name": "Batería de cocina negra con accesorios",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-011.webp"
+  },
+  {
+    "id": 12,
+    "name": "Batería de cocina acero inoxidable",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-012.webp"
+  },
+  {
+    "id": 13,
+    "name": "Juego de cuchillos blanco marmolado",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-013.webp"
+  },
+  {
+    "id": 14,
+    "name": "Batería de cocina rosa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-014.webp"
+  },
+  {
+    "id": 15,
+    "name": "Vajilla blanca 16 piezas",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-015.webp"
+  },
+  {
+    "id": 16,
+    "name": "Vajilla roja 30 piezas",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-016.webp"
+  },
+  {
+    "id": 17,
+    "name": "Especiero giratorio",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-017.webp"
+  },
+  {
+    "id": 18,
+    "name": "Organizador de baño",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-018.webp"
+  },
+  {
+    "id": 19,
+    "name": "Juego de cama",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-019.webp"
+  },
+  {
+    "id": 20,
+    "name": "Cortina de baño",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-020.webp"
+  },
+  {
+    "id": 21,
+    "name": "Colcha negra y gris",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-021.webp"
+  },
+  {
+    "id": 22,
+    "name": "Toalla azul rey",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-022.webp"
+  },
+  {
+    "id": 23,
+    "name": "Cobertor infantil BTS",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-023.webp"
+  },
+  {
+    "id": 24,
+    "name": "Juego de cuchillos acabado madera",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-024.webp"
+  },
+  {
+    "id": 25,
+    "name": "Juego de cuchillos marmolado café",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-025.webp"
+  },
+  {
+    "id": 26,
+    "name": "Ventilador de pedestal Mytek 20 pulgadas",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-026.webp"
+  },
+  {
+    "id": 27,
+    "name": "Cajonera de 4 cajones",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-027.webp"
+  },
+  {
+    "id": 28,
+    "name": "Juego de cuchillos blanco marmolado",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-028.webp"
+  },
+  {
+    "id": 29,
+    "name": "Cubre sillón",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-029.webp"
+  },
+  {
+    "id": 30,
+    "name": "Juego de sartenes turquesa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-030.webp"
+  },
+  {
+    "id": 31,
+    "name": "Mesa barra multiusos",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-031.webp"
+  },
+  {
+    "id": 32,
+    "name": "Estante Duna de 5 niveles",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-032.webp"
+  },
+  {
+    "id": 33,
+    "name": "Mesa barra Triana",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-033.webp"
+  },
+  {
+    "id": 34,
+    "name": "Silla Acapulco mecedora",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-034.webp"
+  },
+  {
+    "id": 35,
+    "name": "Almohada Sognare Colors blanca",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-035.webp"
+  },
+  {
+    "id": 36,
+    "name": "Silla reclinable Zero Gravity",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-036.webp"
+  },
+  {
+    "id": 37,
+    "name": "Almohada Sognare Colors negra",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-037.webp"
+  },
+  {
+    "id": 38,
+    "name": "Cajonera de 10 cajones",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-038.webp"
+  },
+  {
+    "id": 39,
+    "name": "Vaporera El Abuelo 90 litros",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-039.webp"
+  },
+  {
+    "id": 40,
+    "name": "Silla camastro",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-040.webp"
+  },
+  {
+    "id": 41,
+    "name": "Ventilador de techo",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-041.webp"
+  },
+  {
+    "id": 42,
+    "name": "Juego de cocina negro",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-042.webp"
+  },
+  {
+    "id": 43,
+    "name": "Lavadora Acros 15 kg",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-043.webp"
+  },
+  {
+    "id": 44,
+    "name": "Vajilla de cerámica negra 30 piezas",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-044.webp"
+  },
+  {
+    "id": 45,
+    "name": "Ventilador de pedestal",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-045.webp"
+  },
+  {
+    "id": 46,
+    "name": "Refrigerador Midea una puerta",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-046.webp"
+  },
+  {
+    "id": 47,
+    "name": "Set de ollas turquesa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-047.webp"
+  },
+  {
+    "id": 48,
+    "name": "Juego de ollas y sartenes",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-048.webp"
+  },
+  {
+    "id": 49,
+    "name": "Licuadora Oster",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-049.webp"
+  },
+  {
+    "id": 50,
+    "name": "Horno eléctrico Mabe 10 litros",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-050.webp"
+  },
+  {
+    "id": 51,
+    "name": "Protector impermeable de bambú",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-051.webp"
+  },
+  {
+    "id": 52,
+    "name": "Olla a presión premium",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-052.webp"
+  },
+  {
+    "id": 53,
+    "name": "Set de ollas de aluminio",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-053.webp"
+  },
+  {
+    "id": 54,
+    "name": "Set de cocina rosa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-054.webp"
+  },
+  {
+    "id": 55,
+    "name": "Mesa barra multiusos",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-055.webp"
+  },
+  {
+    "id": 56,
+    "name": "Ventilador de pedestal",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-056.webp"
+  },
+  {
+    "id": 57,
+    "name": "Juego de sartenes",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-057.webp"
+  },
+  {
+    "id": 58,
+    "name": "Kit de especias giratorio",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-058.webp"
+  },
+  {
+    "id": 59,
+    "name": "Plancha T-fal azul",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-059.webp"
+  },
+  {
+    "id": 60,
+    "name": "Ventilador de piso 20 pulgadas",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-060.webp"
+  },
+  {
+    "id": 61,
+    "name": "Sartenes con tapa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-061.webp"
+  },
+  {
+    "id": 62,
+    "name": "Colcha negra y gris",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-062.webp"
+  },
+  {
+    "id": 63,
+    "name": "Organizador para baño",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-063.webp"
+  },
+  {
+    "id": 64,
+    "name": "Juego de sartenes turquesa",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-064.webp"
+  },
+  {
+    "id": 65,
+    "name": "Malteadora RCA",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-065.webp"
+  },
+  {
+    "id": 66,
+    "name": "Portagarrafón con alacena",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-066.webp"
+  },
+  {
+    "id": 67,
+    "name": "Hielera Nordic 45 litros",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-067.webp"
+  },
+  {
+    "id": 68,
+    "name": "Microondas AUCMA",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-068.webp"
+  },
+  {
+    "id": 69,
+    "name": "Ventilador de pedestal Mytek",
+    "cat": "Electrodomésticos",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-069.webp"
+  },
+  {
+    "id": 70,
+    "name": "Vaporera de acero inoxidable",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-070.webp"
+  },
+  {
+    "id": 71,
+    "name": "Mesa plegable",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-071.webp"
+  },
+  {
+    "id": 72,
+    "name": "Termo King 5 galones",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-072.webp"
+  },
+  {
+    "id": 73,
+    "name": "Termo 3.8 litros",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-073.webp"
+  },
+  {
+    "id": 74,
+    "name": "Mesa barra multiusos",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-074.webp"
+  },
+  {
+    "id": 75,
+    "name": "Mesa barra Triana",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-075.webp"
+  },
+  {
+    "id": 76,
+    "name": "Silla Acapulco",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-076.webp"
+  },
+  {
+    "id": 77,
+    "name": "Almohada Sognare Colors",
+    "cat": "Descanso",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-077.webp"
+  },
+  {
+    "id": 78,
+    "name": "Silla reclinable Zero Gravity",
+    "cat": "Exterior",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-078.webp"
+  },
+  {
+    "id": 79,
+    "name": "Juego de cuchillos",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-079.webp"
+  },
+  {
+    "id": 80,
+    "name": "Cajonera de 10 cajones",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-080.webp"
+  },
+  {
+    "id": 81,
+    "name": "Batería de cocina de acero inoxidable",
+    "cat": "Cocina",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-081.webp"
+  },
+  {
+    "id": 82,
+    "name": "Armario alto Porto",
+    "cat": "Hogar",
+    "desc": "Consulta precio, detalles y disponibilidad directamente con Novedades Meza.",
+    "img": "assets/producto-082.webp"
+  }
+]
